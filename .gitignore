@@ -1,0 +1,11 @@
+node_modules/
+
+# dist: ignorar todo excepto el .deb
+dist/*
+!dist/*.deb
+
+# cache y perfil de usuario generado en desarrollo
+~/.config/whatsapp-electron/
+
+# logs
+npm-debug.log*
